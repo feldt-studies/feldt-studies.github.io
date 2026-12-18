@@ -52,7 +52,7 @@ people:
   pic: 4
   position: PhD Student
   modal-id: 4
-  bio: "Sabina Akbarova is a PhD student researching agentic AI and its applications in software engineering. Her work focuses on autonomous agents for code generation and software development assistance."
+  bio: "Sabina Akbarova is a PhD student working on automated boundary value exploration in software testing, using quality-diversity search, agentic AI for test case generation, and LLM-generated explanations of boundary behaviors."
   social:
     - title: github
       url: #
